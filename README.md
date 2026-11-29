@@ -80,3 +80,4 @@ media/                Manim build output + voice cache (git-ignored)
 | `e_means` | e-means, Meta's faster K-means (Faiss 1.16) | ✅ done |
 | `millennium` | Millennium Prize Problems, $1M bounties, and the AI race (as of Nov 2026) | ✅ done |
 | `sofa` | The moving sofa problem: Hammersley, Gerver, and Baek's 2024 proof | ✅ done |
+| `code_mode` | Cloudflare's Code Mode: an entire API over MCP in ~1,000 tokens | ✅ done |
