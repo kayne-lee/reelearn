@@ -82,3 +82,4 @@ media/                Manim build output + voice cache (git-ignored)
 | `sofa` | The moving sofa problem: Hammersley, Gerver, and Baek's 2024 proof | ✅ done |
 | `code_mode` | Cloudflare's Code Mode: an entire API over MCP in ~1,000 tokens | ✅ done |
 | `sparse_autoencoder` | Anthropic interview question: untangling polysemantic neurons with a sparse autoencoder | ✅ done |
+| `birthday_paradox` | The birthday paradox: 23 people, 253 pairs, 51% that two share a birthday; Lincoln & Darwin cameo | ✅ done |
